@@ -21,7 +21,7 @@ One interesting feature of subtypes is that some are more closely than others - 
 Fine. You can click on the various Wiki pages in the sidebar to get you started.
 
 ## This looks unfinished...
-For now! It's a part of my PhD project... it will be updated periodically. But it's exciting to exist publicly for you to use, no?
+For now! It's a part of my PhD project... it will be updated periodically. But it's exciting that it exist publicly now for you to use, no?
 
 ## References?
 
