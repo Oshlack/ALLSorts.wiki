@@ -18,7 +18,7 @@ One interesting feature of subtypes is that some are more closely than others - 
 
 ## Look... I just came here to use the classifier... 
 
-Fine. You can click on the various Wiki pages in the sidebar to get you started.
+Fine. You can click on the various Wiki pages in the sidebar to get you started. You might want to start with <a href="https://github.com/Oshlack/ALLSorts/wiki/1.-Installation">installing</a> ALLSorts on your system.
 
 ## This looks unfinished...
 
