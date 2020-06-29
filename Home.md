@@ -22,7 +22,7 @@ Fine. You can click on the various Wiki pages in the sidebar to get you started.
 
 ## This looks unfinished...
 
-It's getting there! It's a part of my PhD project and will be updated periodically. But it's exciting that it exist publicly now for you to use, no? Keep an eye on <a href="https://github.com/Oshlack/ALLSorts/projects">Projects</a> to get an idea for what I'm up to.
+It's a part of my PhD project and will be updated periodically. But it's exciting that it exist publicly now for you to use, no? Keep an eye on <a href="https://github.com/Oshlack/ALLSorts/projects">Projects</a> to get an idea for what I'm up to.
 
 ## References?
 
