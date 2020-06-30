@@ -1,6 +1,6 @@
 # Welcome to ALLSorts!
 
-ALLSorts is a B-Cell Acute Lymphoblastic Leukemia (B-ALL) subtype classifier, taking gene expression counts and making predictions across 20 molecular subtypes and 5 meta-subtypes! This is a Python based implementation utilising the incredible <a href="https://scikit-learn.org/" target="_blank">Scikit Learn</a>.
+ALLSorts is a B-Cell Acute Lymphoblastic Leukemia (B-ALL) subtype classifier, taking gene expression counts and making predictions across 18 molecular subtypes and 5 meta-subtypes! This is a Python based implementation utilising the incredible <a href="https://scikit-learn.org/" target="_blank">Scikit Learn</a>.
 
 ## Hold up - I need some background here...
 
